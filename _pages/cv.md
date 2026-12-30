@@ -147,7 +147,7 @@ Editorial Service
 Peer-reviewing activity
 =====
 
-Gianluca Fabiani has served as a reviewer for several scientific journals (**40**), covering topics related to scientific computing, numerical analysis, machine learning, dynamical systems, and multidisciplinary research. His peer review contributions include the following **(total 112 reviews)**:
+Gianluca Fabiani has served as a reviewer for several scientific journals (**41**), covering topics related to scientific computing, numerical analysis, machine learning, dynamical systems, and multidisciplinary research. His peer review contributions include the following **(total 113 reviews)**:
 
 <!--  values: Q1top-13 (SJR>4), Q1high-7 (SJR>2), Q1-4 (SJR>1), Q1low-2.5 (SJR limit), Q2-1.5, Q3-0.75, Q4-0.3, preprint-0.1 -->
 <!-- secondary venue -2 levels -->
@@ -166,6 +166,7 @@ Gianluca Fabiani has served as a reviewer for several scientific journals (**40*
   * _Plos One_ **6** <!-- Q1low --> <!-- 15 -->
   * _Neurocomputing (Elsevier)_ **2** <!-- Q1 ML so Q1high --> <!-- 14 -->
   * _Nature Communications (Nature Portfolio)_ **1** <!-- Q1top --> <!-- 13-->
+  * _SIAM Journal on Scientific Computing_ **1** <!-- Q1high NA so Q1top --> <!-- 13-->
   * _Computers in Biology and Medicine (Elsevier)_ **2** <!-- Q1 --> <!-- 8 cibm-->
   * _AI (mdpi)_ **3** <!-- Q1 bad reputation so Q1low --> <!-- 7.5 -->
   * _Communications Engineering (Nature Portfolio)_ **1** <!-- Q1high --> <!-- 7 -->
